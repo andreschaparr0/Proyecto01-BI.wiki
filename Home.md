@@ -12,7 +12,9 @@ Pdf:
 # Roles y Tareas
 ### Juan Esteban López
 Yo me desempeñe como líder de analítica. Esto quiere decir que, además de realizar los dos modelos que me correspondían (Bernoulli Naive-Bayes y Multinomial Naive-Bayes), también estuve pendiente de revisar los modelos de cada uno de mis compañeros para verificar cual es el mejor modelo. Adicionalmente contribuí en la construcción del Canvas para la documentación del proceso de aprendizaje automático. Finalmente, junto a mis dos compañeros, realizamos la presentación en la que expusimos los resultados que se obtuvieron a lo largo de esta primera etapa del proyecto.
+
 Para realizar los modelos destiné aproximadamente dos horas en las que revisé la documentación de los dos modelos para implementarlos de la mejor forma. En cuanto a la documentación del proceso de aprendizaje, junto a mi compañero Juan Diego destinamos hora y media. Para la parte que contribuí en la presentación destine una hora y media en la que realice las diapositivas y los videos explicando el proyecto.
+
 Una de las principales complicaciones que enfrente al momento de realizar los trabajos mencionados anteriormente fue la revisión y entendimiento de mis modelos. Si bien son modelos sencillos, en un principio no los conocía por lo que me dirigí a la documentación y destiné un tiempo a entenderlos. Por otro lado, destine un tiempo a entender el alistamiento de los datos que realizo el líder de datos. Finalmente, utilice ChatGPT para ayudas en la implementación del código y errores que salieran.
 
 ### Juan Diego Lozano 
