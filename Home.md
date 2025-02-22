@@ -33,7 +33,9 @@ El principal reto en este proyecto era poder adaptar cada uno de los modelos rea
 
 # Distribución de puntos:
 Juan Esteban: 33.33
+
 Andrés Chaparro: 33.33
+
 Juan Diego: 33.33
 
 En este proyecto nos distribuimos de manera equitativa para que no existiera conflictos dentro del grupo y consideramos que se llevó de la mejor manera. Por mejorar creemos que primero deberíamos leer todo lo que tenemos que entregar para los últimos días no tener claro por ejemplo que toca entregar una wiki, o el tiempo máximo del video y demás.
