@@ -11,6 +11,8 @@ Pdf:
 
 [[VIDEO]](https://youtu.be/yRUaWhtLdiQ)
 
+Para la revisión de las predicciones ver el archivo de PrediccionesSVM.xlsx
+
 # Roles y Tareas
 ### Andrés Felipe Chaparro Díaz  
 
