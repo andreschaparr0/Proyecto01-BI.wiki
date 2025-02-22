@@ -9,7 +9,7 @@ Pdf:
 
 # Resultados (video)
 
-[PONER VIDEO]
+[[VIDEO]](https://youtu.be/yRUaWhtLdiQ)
 
 # Roles y Tareas
 ### Andrés Felipe Chaparro Díaz  
